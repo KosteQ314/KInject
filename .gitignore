@@ -1,1 +1,9 @@
 .opencode
+build
+
+*.exe
+*.obj
+*.o
+*.res
+*.pdb
+*.ilk
