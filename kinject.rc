@@ -1,0 +1,4 @@
+#include <windows.h>
+
+// Embed the application manifest (UAC requireAdministrator + DPI awareness).
+1 RT_MANIFEST "kinject.manifest"
