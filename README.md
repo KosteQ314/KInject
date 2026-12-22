@@ -1,10 +1,7 @@
 # KInject
 
-A minimal DLL injector / ejector for Windows with a plain Win32 GUI.
-
-Select a target process and a DLL (browse or drag-and-drop), then inject it
-with the classic `CreateRemoteThread` + `LoadLibraryW` technique. Ejection
-uses `FreeLibrary` on the same remote module handle.
+A minimal DLL injector / ejector for Windows using `LoadLibrary` and `FreeLibrary`.
+Not aiming for any advanced features, just an open source alternative so you know what you run.
 
 ## Features
 
